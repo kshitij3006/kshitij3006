@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hey there! 👋 I'm Kshitij Gupta
 
-<!--
-**kshitij3006/kshitij3006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science | Machine Learning | Deep Learning | Gen AI Enthusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- Final Year B.Tech Student, Maharaja Agrasen Institute of Technology (MAIT), Delhi  
+- Research Intern at IIT Kharagpur (Mental Health & AI Projects)  
+- CGPA: 8.3 / 10  
+- Deep interest in Data Science, Machine Learning, Deep Learning, Generative AI  
+- Regular coder, problem-solver, and technology explorer
+
+---
+
+## 📚 Tech Stack
+
+- Languages: **Python**
+- Environments: **Jupyter Notebook, VS Code**
+- ML & DL Libraries: **scikit-learn, pandas, TensorFlow, PyTorch**
+- Generative AI/LLMs: **HuggingFace Transformers, OpenAI API**
+- Data: **CSV, SQL**
+
+---
+
+## 🏆 Activities & Projects
+
+- Developed mental health assessment tools leveraging ML modeling  
+- Built advanced models in Deep Learning for emotion, sentiment, and health prediction  
+- Experimented with Gen AI, Large Language Models, and multimodal fusion architectures  
+- Published notebooks and contributed to open-source analytics projects
+
+---
+
+## 📫 Contact & Links
+
+- Email: kshitij2gupta@gmail.com  
+- LinkedIn: [Kshitij Gupta](https://www.linkedin.com/in/kshitij-gupta-02a8a725b/)  
+- Location: Delhi, India
+
+---
+
+Thanks for visiting! Reach out for collaborations, internships, or to discuss AI and data-driven innovations.
